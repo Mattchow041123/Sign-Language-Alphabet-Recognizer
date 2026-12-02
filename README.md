@@ -15,7 +15,7 @@ A real-time computer vision and machine learning application that translates **A
 
 ---
 
-## 📖 Introduction
+## Introduction
 
 Communication is a fundamental human need, yet individuals who are deaf or hard of hearing often face significant barriers when interacting with people who do not know **American Sign Language (ASL)**. 
 
@@ -23,7 +23,7 @@ The **ASL Alphabet Recognizer** bridges this communication gap by analyzing uplo
 
 ---
 
-## 🎯 Key Uses & Applications
+## Key Uses & Applications
 
 * **Image-Based Sign Translation:** Allows users to upload screenshots or photos of ASL hand gestures—from online videos, study materials, or messaging apps—and instantly identify the corresponding letter.
 * **ASL Learning & Self-Study Aid:** Helps students, educators, and beginners verify their handshape accuracy by taking a quick screenshot or photo of their sign and checking the model's prediction.
@@ -32,7 +32,7 @@ The **ASL Alphabet Recognizer** bridges this communication gap by analyzing uplo
 
 ---
 
-## ✨ Core Advantages
+## Core Advantages
 
 * **No Live Camera Setup Required:** Works directly with existing screenshots and image files, eliminating webcam hardware dependencies, framing hassles, and real-time lighting issues.
 * **Fast & Convenient Classification:** Processes uploaded images in seconds to deliver clear, accurate letter predictions without needing continuous video streaming.
