@@ -9,13 +9,13 @@ Group Members:
 	
 	Sebastian B. Santamaria
 
-# 🤟 American Sign Language (ASL) Alphabet Recognizer
+# American Sign Language (ASL) Alphabet Recognizer
 
 A real-time computer vision and machine learning application that translates **American Sign Language (ASL)** fingerspelling gestures (A–Z) into readable text using a standard camera.
 
 ---
 
-## 📖 Introduction
+## Introduction
 
 Communication is a fundamental human need, yet individuals who are deaf or hard of hearing often face significant barriers when interacting with people who do not know **American Sign Language (ASL)**. 
 
@@ -23,7 +23,7 @@ The **ASL Alphabet Recognizer** bridges this communication gap by capturing hand
 
 ---
 
-## 🎯 Key Uses & Applications
+## Key Uses & Applications
 
 * **Everyday Communication Bridge:** Enables deaf and hard-of-hearing individuals to communicate directly with non-signers in workplaces, retail counters, classrooms, and public offices by fingerspelling names, addresses, and specific terms without needing a human interpreter.
 * **ASL Learning & Practice Tool:** Helps students, educators, and beginners practice the ASL alphabet by providing instant visual feedback on handshape and finger placement accuracy.
@@ -32,7 +32,7 @@ The **ASL Alphabet Recognizer** bridges this communication gap by capturing hand
 
 ---
 
-## ✨ Core Advantages
+## Core Advantages
 
 * **Cost-Effective & Non-Invasive:** Relies solely on a standard webcam or smartphone camera rather than expensive, specialized sensor gloves—making it practical and affordable for everyday adoption.
 * **Real-Time Fingerspelling Translation:** Processes video frames rapidly to deliver immediate letter-by-letter output for natural, uninterrupted interaction.
