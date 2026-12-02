@@ -15,26 +15,26 @@ A real-time computer vision and machine learning application that translates **A
 
 ---
 
-## Introduction
+## 📖 Introduction
 
 Communication is a fundamental human need, yet individuals who are deaf or hard of hearing often face significant barriers when interacting with people who do not know **American Sign Language (ASL)**. 
 
-The **ASL Alphabet Recognizer** bridges this communication gap by capturing hand movements through a standard webcam and classifying static and dynamic handshapes representing the 26 letters of the ASL manual alphabet in real time. By converting fingerspelled signs directly into on-screen text, this project serves as an accessible, automated communication aid that fosters smoother, more inclusive interactions.
+The **ASL Alphabet Recognizer** bridges this communication gap by analyzing uploaded screenshots and static images of hand signs and accurately classifying them into the corresponding letters of the ASL manual alphabet. By converting visual handshapes directly into readable text, this project serves as an accessible, automated translation tool that fosters smoother, more inclusive communication and learning.
 
 ---
 
-## Key Uses & Applications
+## 🎯 Key Uses & Applications
 
-* **Everyday Communication Bridge:** Enables deaf and hard-of-hearing individuals to communicate directly with non-signers in workplaces, retail counters, classrooms, and public offices by fingerspelling names, addresses, and specific terms without needing a human interpreter.
-* **ASL Learning & Practice Tool:** Helps students, educators, and beginners practice the ASL alphabet by providing instant visual feedback on handshape and finger placement accuracy.
-* **Healthcare & Emergency Assistance:** Supports fast, clear communication in clinics, hospitals, and urgent situations where immediate understanding is critical and certified interpreters are unavailable.
-* **Touchless Human-Computer Interaction (HCI):** Acts as a foundational input module for hands-free interfaces, allowing users to spell out commands, search queries, or text entries using standard ASL gestures.
+* **Image-Based Sign Translation:** Allows users to upload screenshots or photos of ASL hand gestures—from online videos, study materials, or messaging apps—and instantly identify the corresponding letter.
+* **ASL Learning & Self-Study Aid:** Helps students, educators, and beginners verify their handshape accuracy by taking a quick screenshot or photo of their sign and checking the model's prediction.
+* **Digital Content Accessibility:** Assists in decoding static fingerspelled graphics, educational flashcards, and social media screenshots where captions or text translations are missing.
+* **Dataset & Model Benchmarking:** Provides a clean, reliable baseline for testing image classification and computer vision architectures on static ASL alphabet datasets.
 
 ---
 
-## Core Advantages
+## ✨ Core Advantages
 
-* **Cost-Effective & Non-Invasive:** Relies solely on a standard webcam or smartphone camera rather than expensive, specialized sensor gloves—making it practical and affordable for everyday adoption.
-* **Real-Time Fingerspelling Translation:** Processes video frames rapidly to deliver immediate letter-by-letter output for natural, uninterrupted interaction.
-* **Lightweight & Portable:** Runs on standard laptops and everyday devices without specialized hardware requirements.
-* **Scalable Architecture:** Accurately classifying the 26 ASL handshapes (including motion-based letters like **J** and **Z**) establishes a solid computer vision pipeline ready to expand into full ASL words, phrases, and continuous sentence translation.
+* **No Live Camera Setup Required:** Works directly with existing screenshots and image files, eliminating webcam hardware dependencies, framing hassles, and real-time lighting issues.
+* **Fast & Convenient Classification:** Processes uploaded images in seconds to deliver clear, accurate letter predictions without needing continuous video streaming.
+* **Low Resource & Hardware Overhead:** Because it evaluates single static frames rather than continuous live video feeds, it requires significantly less processing power and runs smoothly on virtually any standard laptop or device.
+* **Scalable Vision Pipeline:** Mastering static image classification across ASL alphabet handshapes builds a strong computer vision foundation that can be extended to batch image processing, mobile photo uploads, or live video feeds in future iterations.
